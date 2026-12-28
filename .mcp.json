@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cachedesign": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--quiet", "cache_server.py"]
+    }
+  }
+}
