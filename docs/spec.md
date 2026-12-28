@@ -64,6 +64,12 @@ The design space (every input the ground accepts):
 
 That is 2,304 valid designs (counted by `tests/unit/test_evaluate.py`).
 
+**About `inclusive`.** Inclusion is kept because it is a defining rule of real cache hierarchies. In this design
+space it rarely changes the result: L2 is always much larger than L1, so L2 almost never evicts a block that L1 is
+still using. Measured: identical mean AMAT at the best design found (10.9248 both ways), and a difference in only
+5 of 20 small-L2 designs, at most 0.03 cycles. The agent is expected to discover this within one or two
+evaluations rather than spend its budget on it.
+
 ## Success criteria
 
 Each criterion has an ID. A test that checks a criterion puts the ID in its name, for example `test_sc3_...`.
