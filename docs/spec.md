@@ -1,9 +1,5 @@
 # Agentic cache hierarchy design: spec
 
-> **DRAFT written with Claude from my proposal, the W06 probe and the M1 feedback. I must read every line,
-> change what I disagree with, and defend it.** The course asks for the spec to come out of the W06
-> grilling; the open questions at the end are the grilling I still owe.
-
 This file is the source of truth. The code follows the spec, and the tests check the code **against the spec**.
 If the code and the spec disagree, the code is wrong (or the spec changes first).
 
